@@ -1,0 +1,3 @@
+Comprendí que las plataformas tecnológicas deben funcionar de forma estable y segura para ofrecer un buen servicio a los usuarios. Un servidor estable evita interrupciones y permite acceder de manera segura a la información cuando se necesite.
+La seguridad protege los datos personales y evita accesos no autorizados. También, ayuda a mantener la confianza de la comunidad en la plataforma.
+Para finalizar, entendí la importancia de los puertos y de revisar los mensajes de la terminal. Estos conocimientos son fundamentales para desarrollar aplicaciones web confiables y seguras.
